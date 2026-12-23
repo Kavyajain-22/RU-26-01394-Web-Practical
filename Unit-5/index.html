@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavya Jain — Personal Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img
+          class="avatar"
+          src="../assets/kavya.jpeg"
+          data-cfg-src="studentPhotoPath"
+          data-cfg-alt="studentPhotoAlt"
+          alt="Student photograph"
+          width="48"
+          height="48"
+        >
+        <div>
+          <h1 data-cfg="studentName">Personal Portfolio</h1>
+          <p class="tagline" data-cfg="courseName"></p>
+        </div>
+      </div>
+
+      <nav aria-label="Portfolio sections">
+        <ul class="nav-list">
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container portfolio-grid">
+    <section id="about" class="card about-card" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p data-cfg="profileBio"></p>
+      <p class="muted">
+        <span data-cfg="universityName"></span> &middot; <span data-cfg="city"></span> &middot; Session: <span data-cfg="academicSession"></span> &middot; Roll No: <span data-cfg="rollNumber"></span>
+      </p>
+    </section>
+
+    <div class="column">
+      <section id="education" class="card" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ol id="education-list" class="edu-list"></ol>
+      </section>
+    </div>
+
+    <div class="column">
+      <section id="skills" class="card" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <ul id="skills-list" class="skills-grid"></ul>
+      </section>
+
+      <section id="contact" class="card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <ul class="contact-list">
+          <li><span class="contact-label">Email</span><span class="contact-value" data-cfg="email"></span></li>
+          <li data-cfg-field="phone"><span class="contact-label">Phone</span><span class="contact-value" data-cfg="phone"></span></li>
+          <li><span class="contact-label">GitHub</span><a id="github-link" class="contact-value" data-cfg="githubUrl" data-cfg-href="githubUrl" rel="noopener noreferrer"></a></li>
+          <li data-cfg-field="linkedinUrl"><span class="contact-label">LinkedIn</span><a id="linkedin-link" class="contact-value" data-cfg="linkedinUrl" data-cfg-href="linkedinUrl" rel="noopener noreferrer"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> <span data-cfg="studentName"></span></p>
+    </div>
+  </footer>
+
+  <script src="../config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

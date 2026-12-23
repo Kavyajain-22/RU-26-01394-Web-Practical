@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Card — Kavya Jain</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <article class="student-card">
+      <img
+        class="student-photo"
+        src="../assets/kavya.jpeg"
+        data-cfg-src="studentPhotoPath"
+        data-cfg-alt="studentPhotoAlt"
+        alt="Student photograph"
+        width="160"
+        height="160"
+      >
+      <div class="student-details">
+        <h1 class="student-name" data-cfg="studentName">Student Name</h1>
+        <p class="course" data-cfg="courseName">Course Name</p>
+        <ul class="meta">
+          <li><strong>Roll Number:</strong> <span data-cfg="rollNumber"></span></li>
+          <li><strong>Semester:</strong> <span data-cfg="semester"></span> (<span data-cfg="academicSession"></span>)</li>
+          <li><strong>University:</strong> <span data-cfg="universityName"></span></li>
+          <li><strong>City:</strong> <span data-cfg="city"></span></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <script src="../config.js"></script>
+</body>
+</html>
